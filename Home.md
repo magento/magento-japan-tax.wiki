@@ -1,1 +1,3 @@
-Welcome to the magento-japan-tax wiki!
+## Japanese Consumption Tax Extension For Magento2
+
+Japanese Consumption Tax Extension For Magento2は日本のインボイス制度に対応したMagento エクステンションです。
