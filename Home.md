@@ -41,6 +41,6 @@ Japanese Consumption Tax Extension For Magento2は日本のインボイス制度
 
 ### [FAQ](https://github.com/magento/magento-japan-tax/wiki/FAQ)
 
-### [Install](https://github.com/magento/magento-japan-tax/wiki/Install)
+### [Setup](https://github.com/magento/magento-japan-tax/wiki/Install)
 
 ### [History](https://github.com/magento/magento-japan-tax/releases)
