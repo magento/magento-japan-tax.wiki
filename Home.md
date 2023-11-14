@@ -39,5 +39,8 @@ Japanese Consumption Tax Extension For Magento2は日本のインボイス制度
 * ユーザーが指定した方法で端数計算​​
 6. すでに出ている税込金額と端数処理した税額を用いて請求書作成（適格請求書）
 
-[FAQ](https://github.com/magento/magento-japan-tax/wiki#:~:text=Home-,FAQ,-%E7%A8%8E%E9%A1%8D%E3%81%AE%E8%A8%88%E7%AE%97)
-[History](https://github.com/magento/magento-japan-tax/wiki#:~:text=FAQ-,History,-Install)
+### [FAQ](https://github.com/magento/magento-japan-tax/wiki#:~:text=Home-,FAQ,-%E7%A8%8E%E9%A1%8D%E3%81%AE%E8%A8%88%E7%AE%97)
+
+### [History](https://github.com/magento/magento-japan-tax/wiki#:~:text=FAQ-,History,-Install)
+
+### [Version](https://github.com/magento/magento-japan-tax/wiki#:~:text=History-,Install,-Add%20a%20custom)
