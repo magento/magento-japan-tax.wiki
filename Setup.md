@@ -14,6 +14,20 @@
 
 ### Composer
 
-### マニュアル
+```
+```
 
-## エクステンション有効化
+### マニュアルインストール
+
+ソースコードをレポジトリからClone
+
+```
+mkdir -p app/code/Magentoj
+git clone git@github.com:magento/magento-japan-tax.git app/code/Magentoj/JapaneseConsumptionTax
+```
+
+プラグイン有効化
+
+```
+bin/magento module:enable Magentoj_JapaneseConsumptionTax
+```
