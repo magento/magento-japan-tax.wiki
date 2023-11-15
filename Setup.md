@@ -15,6 +15,7 @@
 ### Composer
 
 ```
+composer require magentoj/magento-japan-tax
 ```
 
 ### マニュアルインストール
