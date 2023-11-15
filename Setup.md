@@ -12,16 +12,10 @@
 
 ## インストール
 
-### Composer
+### Composer経由でのインストール
 
 ```
 composer require magentoj/magento-japan-tax
-```
-
-プラグイン有効化
-
-```
-bin/magento module:enable Magentoj_JapaneseConsumptionTax
 ```
 
 ### マニュアルインストール
@@ -33,7 +27,7 @@ mkdir -p app/code/Magentoj
 git clone git@github.com:magento/magento-japan-tax.git app/code/Magentoj/JapaneseConsumptionTax
 ```
 
-プラグイン有効化
+## プラグイン有効化
 
 ```
 bin/magento module:enable Magentoj_JapaneseConsumptionTax
