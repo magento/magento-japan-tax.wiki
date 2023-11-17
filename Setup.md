@@ -34,7 +34,8 @@ bin/magento module:enable Magentoj_JapaneseConsumptionTax
 ```
 
 ## 設定
-### 注文・請求書・クレジットメモの取引メールに登録番号を追加する
+
+### 注文・請求書・クレジットメモの取引メールに登録番号を追加
 
 1. 「マーケティング」->「メールテンプレート」->「新規テンプレートを追加」をクリック
 2. 「テンプレート」ドロップダウンメニューから、「Magentoj_JapaneseConsumptionTax」の「フッター」を選択
